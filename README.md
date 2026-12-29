@@ -123,3 +123,5 @@ and close this terminal to discard the temporary variables. Restart as in START_
 - https://render.com/docs/outbound-ip-addresses
 - https://www.mongodb.com/docs/atlas/security/ip-access-list/
 - https://www.mongodb.com/docs/atlas/driver-connection/
+#   M E R N _ P R O J E C T _ D A Y _ 2  
+ 
